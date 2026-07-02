@@ -3,6 +3,10 @@
 [![Version](https://img.shields.io/badge/version-1.0-green.svg)](https://github.com/lemoinep/Agentic-HPC-Scheduler)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
+[![Agents](https://img.shields.io/badge/Agentic-AI-purple.svg)]()
+[![RL](https://img.shields.io/badge/RL-PPO-yellow.svg)]()
+[![HPC](https://img.shields.io/badge/HPC-scheduling-critical.svg)]()
+[![Slurm](https://img.shields.io/badge/Slurm-compatible-blueviolet.svg)]()
 
 ---
 
